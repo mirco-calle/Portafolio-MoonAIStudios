@@ -13,7 +13,7 @@ const SideMenu = () => {
     <aside className="hidden md:flex flex-col w-64 h-screen sticky top-0 bg-background-light dark:bg-background-dark border-r border-gray-200 dark:border-gray-800 transition-colors duration-200">
       <div className="p-8">
         <h1 className="text-slate-900 dark:text-white text-2xl font-black tracking-[0.25em] uppercase">
-          J.D. EDITING
+          MOONAI STUDIOS
         </h1>
       </div>
 

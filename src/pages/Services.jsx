@@ -1,6 +1,8 @@
 import React from "react";
+import { useNavigate } from "react-router-dom";
 
 export function Services() {
+  const navigate = useNavigate();
   const services = [
     {
       title: "Edición de Anuncios para Redes Sociales",
@@ -109,7 +111,10 @@ export function Services() {
                 ))}
               </ul>
             </div>
-            <button className="w-full bg-slate-900 dark:bg-white text-white dark:text-slate-900 font-black py-4 rounded-2xl text-sm uppercase tracking-widest transition-all hover:bg-primary dark:hover:bg-primary hover:text-white dark:hover:text-white shadow-lg active:scale-[0.98]">
+            <button
+              onClick={() => navigate("/contact")}
+              className="w-full bg-slate-900 dark:bg-white text-white dark:text-slate-900 font-black py-4 rounded-2xl text-sm uppercase tracking-widest transition-all hover:bg-primary dark:hover:bg-primary hover:text-white dark:hover:text-white shadow-lg active:scale-[0.98]"
+            >
               Solicitar Presupuesto
             </button>
           </div>

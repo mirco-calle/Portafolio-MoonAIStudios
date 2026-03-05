@@ -1,7 +1,9 @@
 import React from "react";
+import { useNavigate } from "react-router-dom";
 import profile from "../assets/profile.png";
 
 export function About() {
+  const navigate = useNavigate();
   return (
     <div className="flex flex-col h-full max-w-6xl mx-auto">
       {/* Project Hero Section */}
@@ -217,7 +219,10 @@ export function About() {
               Trabajemos juntos para llevar tu marca al siguiente nivel con
               contenido de alto impacto.
             </p>
-            <button className="bg-white text-primary px-10 py-4 rounded-2xl font-black text-sm uppercase tracking-widest shadow-xl hover:scale-105 active:scale-95 transition-all">
+            <button
+              onClick={() => navigate("/contact")}
+              className="bg-white text-primary px-10 py-4 rounded-2xl font-black text-sm uppercase tracking-widest shadow-xl hover:scale-105 active:scale-95 transition-all"
+            >
               Colaboremos Ahora
             </button>
             <p className="text-white/60 text-xs mt-6 font-bold uppercase tracking-widest">

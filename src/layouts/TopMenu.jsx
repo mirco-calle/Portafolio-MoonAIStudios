@@ -1,12 +1,14 @@
 import React from "react";
+import { useNavigate } from "react-router-dom";
 
 const TopMenu = ({ onThemeToggle, isDark }) => {
+  const navigate = useNavigate();
   return (
     <header className="flex items-center justify-between px-4 md:px-8 py-4 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md sticky top-0 z-40 border-b border-gray-200 dark:border-gray-800 transition-colors duration-200">
       {/* Branding - Visible only on mobile since SideMenu has it for desktop */}
       <div className="md:hidden">
         <h1 className="text-slate-900 dark:text-white text-base md:text-lg font-black tracking-[0.2em] uppercase">
-          J.D. EDITING
+          MOONAI STUDIOS
         </h1>
       </div>
 
@@ -36,7 +38,10 @@ const TopMenu = ({ onThemeToggle, isDark }) => {
           </span>
         </button>
 
-        <button className="hidden sm:flex items-center gap-2 bg-primary text-white px-5 py-2 rounded-full font-bold text-sm shadow-lg shadow-primary/20 hover:scale-[1.02] active:scale-[0.98] transition-all">
+        <button
+          onClick={() => navigate("/contact")}
+          className="hidden sm:flex items-center gap-2 bg-primary text-white px-5 py-2 rounded-full font-bold text-sm shadow-lg shadow-primary/20 hover:scale-[1.02] active:scale-[0.98] transition-all"
+        >
           <span className="material-symbols-outlined text-xl">mail</span>
           Contacto
         </button>
