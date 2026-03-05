@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: "Plus Jakarta Sans", "Inter", sans-serif;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+  }
+
+  /* Hide scrollbar for cleaner mobile look */
+  ::-webkit-scrollbar {
+    width: 0px;
+    background: transparent;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body.dark {
+    color-scheme: dark;
+  }
+}
+
+@layer components {
+  .glow-button {
+    @apply transition-all duration-200;
+    box-shadow: 0 0 15px rgba(13, 127, 242, 0.4);
+  }
+
+  .glow-button:active {
+    @apply scale-[0.98];
+    box-shadow: 0 0 25px rgba(13, 127, 242, 0.6);
+  }
+
+  .input-dark {
+    @apply bg-surface-dark border-gray-800 focus:border-primary focus:ring-1 focus:ring-primary text-white placeholder-gray-500 rounded-xl transition-all;
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+.animate-shimmer {
+  animation: shimmer 2s infinite;
+}
+
+/* Material Symbols Fill class */
+.font-variation-settings-fill {
+  font-variation-settings:
+    "FILL" 1,
+    "wght" 400,
+    "GRAD" 0,
+    "opsz" 24;
+}
